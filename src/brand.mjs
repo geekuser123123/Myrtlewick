@@ -1,0 +1,8 @@
+// Brand mark — a rounded diamond badge holding a crepe-myrtle bloom cluster on its branching stem.
+/** Logo mark SVG. `id` must be unique per page instance. */
+export function markSvg(id = 'mw', cls = 'brand__mark') {
+  return `<svg class="${cls}" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2A3C"/><stop offset="1" stop-color="#271C29"/></linearGradient></defs><rect x="4" y="4" width="40" height="40" rx="12" transform="rotate(45 24 24)" fill="url(#${id})"/><path d="M24 41c0-6 .2-11 1.2-15M24.4 31c-2.4-1.6-4.2-3.6-5.2-6M25 28.6c2.2-1.2 4-3 5-5.4" stroke="#8A6A55" stroke-width="1.6" fill="none" stroke-linecap="round"/><g fill="#E46A9A"><circle cx="24" cy="13" r="3.2"/><circle cx="20.2" cy="16.4" r="3.2"/><circle cx="27.8" cy="16.4" r="3.2"/><circle cx="24" cy="18.8" r="3.4"/><circle cx="21" cy="21.4" r="2.8"/><circle cx="27" cy="21.4" r="2.8"/><circle cx="24" cy="24.4" r="2.6"/><circle cx="16.4" cy="20.6" r="2.4"/><circle cx="31.6" cy="20.6" r="2.4"/></g><g fill="#F6B4CC"><circle cx="22.6" cy="12" r="1.1"/><circle cx="19.2" cy="15.4" r="1.1"/><circle cx="26.6" cy="15.6" r="1.1"/><circle cx="23" cy="18" r="1.1"/><circle cx="26.2" cy="20.6" r="1"/></g><g fill="#7FA86A"><path d="M18.6 26.6c-2.6.6-4.6-.2-5.6-2 2.4-.6 4.4 0 5.6 2Z"/><path d="M29.4 26.6c2.6.6 4.6-.2 5.6-2-2.4-.6-4.4 0-5.6 2Z"/></g><rect x="4" y="4" width="40" height="40" rx="12" transform="rotate(45 24 24)" fill="none" stroke="#E46A9A" stroke-width="1.6"/></svg>`;
+}
+
+export const markFile = () =>
+  markSvg('g', 'mark').replace('<svg class="mark"', '<svg xmlns="http://www.w3.org/2000/svg"').replace(' aria-hidden="true" focusable="false"', '');
