@@ -15,7 +15,7 @@
 export default {
   site: {
     url: 'https://myrtlewick.kevin-c4h.workers.dev', // no trailing slash — confirm after first Cloudflare deploy
-    googleSiteVerification: null, // Search Console HTML-tag "content" value
+    googleSiteVerification: 'yJ2MCn8DmS70i3YDiSRpKc6Bji7SSIlfsiE1qJCS8Q8', // Search Console HTML-tag "content" value
     locale: 'en_US',
     language: 'en-US',
   },
