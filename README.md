@@ -33,7 +33,7 @@ and won't send. Setup steps: `docs/N8N-FORM-SETUP.md`.
 
 ## Office
 
-**[street address — to be provided], Charlotte, NC** (storefront office). Phone: **(980) 385-4370**.
+**1101 South Blvd, Charlotte, NC 28203** (storefront office). Phone: **(980) 385-4370**.
 
 ## Structure
 

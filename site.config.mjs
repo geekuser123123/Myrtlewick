@@ -40,10 +40,10 @@ export default {
      */
     locationType: 'office',
     address: {
-      streetAddress: null, // TODO: full address to be provided
+      streetAddress: '1101 South Blvd', // real, staffed office — add suite if any
       addressLocality: 'Charlotte',
       addressRegion: 'NC',
-      postalCode: null,
+      postalCode: '28203',
       addressCountry: 'US',
     },
     geo: null, // real coordinates of the office only
